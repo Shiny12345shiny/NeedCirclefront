@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "https://needcircle-1.onrender.com/";
+const API_BASE_URL = "https://needcircle-1.onrender.com/api";
 
 // Automatically gets the backend address for images
 export const MEDIA_BASE_URL = API_BASE_URL.replace("/api", "");
