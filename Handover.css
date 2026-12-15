@@ -1,0 +1,148 @@
+
+.handover-page {
+    min-height: 100vh;
+    padding: 40px 7%;
+    background: #f7f5ef;
+    color: #303b35;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.handover-container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.handover-back {
+    padding: 10px 18px;
+    background: #e9eee7;
+    color: #547664;
+    border: none;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.handover-heading {
+    margin: 35px 0 8px;
+    color: #344e41;
+    font-size: 32px;
+}
+
+.handover-subtitle {
+    color: #899188;
+    margin-bottom: 30px;
+}
+
+.handover-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.handover-card {
+    background: #fbfaf6;
+    border: 1px solid #e5e2d8;
+    border-radius: 17px;
+    padding: 24px;
+    box-shadow: 0 5px 18px rgba(62, 72, 61, 0.05);
+}
+
+.handover-card h3 {
+    color: #344e41;
+    margin-bottom: 18px;
+    font-size: 19px;
+}
+
+.handover-info {
+    padding: 12px 0;
+    border-bottom: 1px solid #eeece5;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.handover-info span:first-child {
+    color: #899188;
+}
+
+.handover-info strong {
+    color: #465b4c;
+    text-align: right;
+}
+
+.handover-status {
+    display: inline-block;
+    padding: 7px 13px;
+    margin-top: 17px;
+    border-radius: 20px;
+    background: #e8efe7;
+    color: #547664;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.handover-message {
+    margin-top: 18px;
+    padding: 14px;
+    background: #f0f3ed;
+    color: #647467;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.handover-empty {
+    padding: 45px 20px;
+    text-align: center;
+    background: #fbfaf6;
+    border: 1px dashed #d8ded3;
+    border-radius: 16px;
+    color: #899188;
+}
+
+.handover-error {
+    color: #b45353;
+    margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+    .handover-page {
+        padding: 25px 5%;
+    }
+
+    .handover-heading {
+        font-size: 26px;
+    }
+}
+
+/* Handover action buttons */
+
+.handover-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.handover-actions button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #547664;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.handover-actions button:hover:not(:disabled) {
+    background: #3f5f4d;
+    transform: translateY(-2px);
+}
+
+.handover-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

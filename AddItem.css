@@ -1,0 +1,75 @@
+
+.add-item-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f7ff;
+}
+
+.back-button {
+  padding: 10px 18px;
+  border: none;
+  background: #e7eaff;
+  color: #5145cd;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-item-card {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.add-item-card h2 {
+  color: #28264a;
+  margin-bottom: 8px;
+}
+
+.add-item-card p {
+  color: #777;
+  margin-bottom: 22px;
+}
+
+.add-item-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-item-card label {
+  font-weight: 600;
+  color: #333;
+}
+
+.add-item-card input,
+.add-item-card select,
+.add-item-card textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.add-item-card textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.add-item-card form button {
+  margin-top: 12px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #6558df;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-item-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
