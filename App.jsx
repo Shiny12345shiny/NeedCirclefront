@@ -1,5 +1,4 @@
-
-import ItemCard from './components/ItemCard'
+import ItemCard from "./components/ItemCard"
 import { useEffect, useState } from 'react'
 import './App.css'
 import Disputes from './Disputes'
