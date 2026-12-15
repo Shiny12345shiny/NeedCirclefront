@@ -1,8 +1,7 @@
 
 import './Disputes.css'
 import { useEffect, useState } from 'react'
-import { apiRequest } from './api'
-import { MEDIA_BASE_URL } from './api'
+import { apiRequest, MEDIA_BASE_URL } from './api'
 function Disputes({ onBack }) {
     const [disputes, setDisputes] = useState([])
     const [bookingId, setBookingId] = useState('')
@@ -502,7 +501,7 @@ function Disputes({ onBack }) {
                                 {dispute.evidence?.length > 0 ? (
                                     <div className="evidence-grid">
                                         {dispute.evidence.map(evidence => {
-                                            const imageUrl = evidence.image?.startsWith('http')
+                                              const imageUrl = evidence.image?.startsWith('http')
     ? evidence.image
     : `${MEDIA_BASE_URL}${evidence.image || ''}`
 
