@@ -393,10 +393,4 @@ When continuing this project:
 - Never expose environment secrets.
 - Preserve existing project functionality.
 
-## 12. How to Continue in a New Chat
 
-Paste this summary and say:
-
-"Continue my NeedCircle project from this summary. I am a beginner. Explain step by step in simple English/Tanglish. Don't change working code unnecessarily. First check the current status and help me finish the pending Supabase evidence upload and Disputes API testing."
-
-END OF PROJECT DOCUMENTATION
